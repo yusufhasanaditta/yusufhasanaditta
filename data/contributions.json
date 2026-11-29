@@ -4,42 +4,10 @@
    "login": "yusufhasanaditta",
    "createdAt": "2025-10-29T13:08:35Z",
    "contributionsCollection": {
-    "totalCommitContributions": 72,
+    "totalCommitContributions": 75,
     "contributionCalendar": {
-     "totalContributions": 79,
+     "totalContributions": 82,
      "weeks": [
-      {
-       "contributionDays": [
-        {
-         "date": "2025-11-23",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-24",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-25",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-26",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-27",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-28",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-29",
-         "contributionCount": 0
-        }
-       ]
-      },
       {
        "contributionDays": [
         {
@@ -1703,6 +1671,14 @@
          "contributionCount": 0
         }
        ]
+      },
+      {
+       "contributionDays": [
+        {
+         "date": "2026-11-29",
+         "contributionCount": 3
+        }
+       ]
       }
      ]
     }
@@ -1711,18 +1687,6 @@
     "totalCount": 7,
     "nodes": [
      {
-      "name": "yusufhasanaditta",
-      "description": "Profile README: animated SVG cards",
-      "stargazerCount": 0,
-      "primaryLanguage": {
-       "name": "Python",
-       "color": "#3572A5"
-      },
-      "pushedAt": "2026-11-27T12:20:50Z",
-      "homepageUrl": null,
-      "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
-     },
-     {
       "name": "EWUdiots",
       "description": "EWUdiots: unofficial student hub for East West University — routine, CGPA, 3D campus map, live notices, faculty directory, study tools",
       "stargazerCount": 0,
@@ -1730,7 +1694,7 @@
        "name": "JavaScript",
        "color": "#f1e05a"
       },
-      "pushedAt": "2026-11-27T05:49:45Z",
+      "pushedAt": "2026-11-29T05:07:18Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/EWUdiots"
      },
@@ -1742,9 +1706,21 @@
        "name": "PHP",
        "color": "#4F5D95"
       },
-      "pushedAt": "2026-11-17T19:37:54Z",
+      "pushedAt": "2026-11-28T18:07:14Z",
       "homepageUrl": "https://language-hub-mu.vercel.app",
       "url": "https://github.com/yusufhasanaditta/language-hub"
+     },
+     {
+      "name": "yusufhasanaditta",
+      "description": "Profile README: animated SVG cards",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "Python",
+       "color": "#3572A5"
+      },
+      "pushedAt": "2026-11-28T11:45:24Z",
+      "homepageUrl": null,
+      "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
      {
       "name": "porichoy",
