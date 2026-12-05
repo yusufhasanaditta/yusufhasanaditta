@@ -4,9 +4,9 @@
    "login": "yusufhasanaditta",
    "createdAt": "2025-10-29T13:08:35Z",
    "contributionsCollection": {
-    "totalCommitContributions": 80,
+    "totalCommitContributions": 83,
     "contributionCalendar": {
-     "totalContributions": 87,
+     "totalContributions": 91,
      "weeks": [
       {
        "contributionDays": [
@@ -1696,7 +1696,11 @@
         },
         {
          "date": "2026-12-04",
-         "contributionCount": 0
+         "contributionCount": 1
+        },
+        {
+         "date": "2026-12-05",
+         "contributionCount": 3
         }
        ]
       }
@@ -1704,8 +1708,32 @@
     }
    },
    "repositories": {
-    "totalCount": 7,
+    "totalCount": 8,
     "nodes": [
+     {
+      "name": "oncoagent-mvp",
+      "description": "OncoAgent: AI decision support for oncologists. Aethermind 2026 Round 1 static mockup and docs.",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "HTML",
+       "color": "#e34c26"
+      },
+      "pushedAt": "2026-12-05T06:44:20Z",
+      "homepageUrl": "https://oncoagent-mvp.vercel.app",
+      "url": "https://github.com/yusufhasanaditta/oncoagent-mvp"
+     },
+     {
+      "name": "yusufhasanaditta",
+      "description": "Profile README: animated SVG cards",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "Python",
+       "color": "#3572A5"
+      },
+      "pushedAt": "2026-12-04T04:17:26Z",
+      "homepageUrl": null,
+      "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
+     },
      {
       "name": "EWUdiots",
       "description": "EWUdiots: unofficial student hub for East West University — routine, CGPA, 3D campus map, live notices, faculty directory, study tools",
@@ -1717,18 +1745,6 @@
       "pushedAt": "2026-12-03T06:08:39Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/EWUdiots"
-     },
-     {
-      "name": "yusufhasanaditta",
-      "description": "Profile README: animated SVG cards",
-      "stargazerCount": 0,
-      "primaryLanguage": {
-       "name": "Python",
-       "color": "#3572A5"
-      },
-      "pushedAt": "2026-12-03T02:17:16Z",
-      "homepageUrl": null,
-      "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
      {
       "name": "language-hub",
