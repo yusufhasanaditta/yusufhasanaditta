@@ -4,42 +4,10 @@
    "login": "yusufhasanaditta",
    "createdAt": "2025-10-29T13:08:35Z",
    "contributionsCollection": {
-    "totalCommitContributions": 83,
+    "totalCommitContributions": 86,
     "contributionCalendar": {
-     "totalContributions": 91,
+     "totalContributions": 94,
      "weeks": [
-      {
-       "contributionDays": [
-        {
-         "date": "2025-11-30",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-01",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-02",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-03",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-04",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-05",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-06",
-         "contributionCount": 0
-        }
-       ]
-      },
       {
        "contributionDays": [
         {
@@ -1700,7 +1668,15 @@
         },
         {
          "date": "2026-12-05",
-         "contributionCount": 3
+         "contributionCount": 6
+        }
+       ]
+      },
+      {
+       "contributionDays": [
+        {
+         "date": "2026-12-06",
+         "contributionCount": 0
         }
        ]
       }
@@ -1715,10 +1691,10 @@
       "description": "OncoAgent: AI decision support for oncologists. Aethermind 2026 Round 1 static mockup and docs.",
       "stargazerCount": 0,
       "primaryLanguage": {
-       "name": "HTML",
-       "color": "#e34c26"
+       "name": "JavaScript",
+       "color": "#f1e05a"
       },
-      "pushedAt": "2026-12-05T06:44:20Z",
+      "pushedAt": "2026-12-05T16:40:03Z",
       "homepageUrl": "https://oncoagent-mvp.vercel.app",
       "url": "https://github.com/yusufhasanaditta/oncoagent-mvp"
      },
@@ -1730,7 +1706,7 @@
        "name": "Python",
        "color": "#3572A5"
       },
-      "pushedAt": "2026-12-04T04:17:26Z",
+      "pushedAt": "2026-12-05T11:57:53Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
