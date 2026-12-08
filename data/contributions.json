@@ -4,9 +4,9 @@
    "login": "yusufhasanaditta",
    "createdAt": "2025-10-29T13:08:35Z",
    "contributionsCollection": {
-    "totalCommitContributions": 86,
+    "totalCommitContributions": 88,
     "contributionCalendar": {
-     "totalContributions": 94,
+     "totalContributions": 96,
      "weeks": [
       {
        "contributionDays": [
@@ -1681,6 +1681,10 @@
         {
          "date": "2026-12-07",
          "contributionCount": 0
+        },
+        {
+         "date": "2026-12-08",
+         "contributionCount": 2
         }
        ]
       }
@@ -1691,6 +1695,18 @@
     "totalCount": 8,
     "nodes": [
      {
+      "name": "EWUdiots",
+      "description": "EWUdiots: unofficial student hub for East West University — routine, CGPA, 3D campus map, live notices, faculty directory, study tools",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "JavaScript",
+       "color": "#f1e05a"
+      },
+      "pushedAt": "2026-12-07T22:04:05Z",
+      "homepageUrl": null,
+      "url": "https://github.com/yusufhasanaditta/EWUdiots"
+     },
+     {
       "name": "yusufhasanaditta",
       "description": "Profile README: animated SVG cards",
       "stargazerCount": 0,
@@ -1698,7 +1714,7 @@
        "name": "Python",
        "color": "#3572A5"
       },
-      "pushedAt": "2026-12-06T11:54:49Z",
+      "pushedAt": "2026-12-07T13:26:24Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
@@ -1713,18 +1729,6 @@
       "pushedAt": "2026-12-05T16:40:03Z",
       "homepageUrl": "https://oncoagent-mvp.vercel.app",
       "url": "https://github.com/yusufhasanaditta/oncoagent-mvp"
-     },
-     {
-      "name": "EWUdiots",
-      "description": "EWUdiots: unofficial student hub for East West University — routine, CGPA, 3D campus map, live notices, faculty directory, study tools",
-      "stargazerCount": 0,
-      "primaryLanguage": {
-       "name": "JavaScript",
-       "color": "#f1e05a"
-      },
-      "pushedAt": "2026-12-03T06:08:39Z",
-      "homepageUrl": null,
-      "url": "https://github.com/yusufhasanaditta/EWUdiots"
      },
      {
       "name": "language-hub",
