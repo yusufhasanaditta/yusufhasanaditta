@@ -4,42 +4,10 @@
    "login": "yusufhasanaditta",
    "createdAt": "2025-10-29T13:08:35Z",
    "contributionsCollection": {
-    "totalCommitContributions": 88,
+    "totalCommitContributions": 89,
     "contributionCalendar": {
-     "totalContributions": 96,
+     "totalContributions": 98,
      "weeks": [
-      {
-       "contributionDays": [
-        {
-         "date": "2025-12-07",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-08",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-09",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-10",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-11",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-12",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-13",
-         "contributionCount": 0
-        }
-       ]
-      },
       {
        "contributionDays": [
         {
@@ -1703,13 +1671,33 @@
          "contributionCount": 0
         }
        ]
+      },
+      {
+       "contributionDays": [
+        {
+         "date": "2026-12-13",
+         "contributionCount": 2
+        }
+       ]
       }
      ]
     }
    },
    "repositories": {
-    "totalCount": 8,
+    "totalCount": 9,
     "nodes": [
+     {
+      "name": "knowledge-graph-builder",
+      "description": "Live meetings and lectures turned into an interactive knowledge graph: decisions, actions and cross-meeting contradictions in real time",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "Python",
+       "color": "#3572A5"
+      },
+      "pushedAt": "2026-12-13T16:25:13Z",
+      "homepageUrl": null,
+      "url": "https://github.com/yusufhasanaditta/knowledge-graph-builder"
+     },
      {
       "name": "yusufhasanaditta",
       "description": "Profile README: animated SVG cards",
@@ -1718,7 +1706,7 @@
        "name": "Python",
        "color": "#3572A5"
       },
-      "pushedAt": "2026-12-11T19:34:30Z",
+      "pushedAt": "2026-12-12T18:13:32Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
