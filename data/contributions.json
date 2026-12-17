@@ -4,9 +4,9 @@
    "login": "yusufhasanaditta",
    "createdAt": "2025-10-29T13:08:35Z",
    "contributionsCollection": {
-    "totalCommitContributions": 89,
+    "totalCommitContributions": 91,
     "contributionCalendar": {
-     "totalContributions": 98,
+     "totalContributions": 101,
      "weeks": [
       {
        "contributionDays": [
@@ -1688,7 +1688,11 @@
         },
         {
          "date": "2026-12-16",
-         "contributionCount": 0
+         "contributionCount": 1
+        },
+        {
+         "date": "2026-12-17",
+         "contributionCount": 2
         }
        ]
       }
@@ -1696,8 +1700,32 @@
     }
    },
    "repositories": {
-    "totalCount": 9,
+    "totalCount": 10,
     "nodes": [
+     {
+      "name": "EWUdiots",
+      "description": "EWUdiots: unofficial student hub for East West University — routine, CGPA, 3D campus map, live notices, faculty directory, study tools",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "JavaScript",
+       "color": "#f1e05a"
+      },
+      "pushedAt": "2026-12-17T02:13:34Z",
+      "homepageUrl": null,
+      "url": "https://github.com/yusufhasanaditta/EWUdiots"
+     },
+     {
+      "name": "fertiva-ivf-website",
+      "description": "Fertiva IVF Centre website — Next.js + Tailwind, EN/BN",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "TypeScript",
+       "color": "#3178c6"
+      },
+      "pushedAt": "2026-12-16T20:33:23Z",
+      "homepageUrl": "https://fertiva-ivf-website.vercel.app",
+      "url": "https://github.com/yusufhasanaditta/fertiva-ivf-website"
+     },
      {
       "name": "yusufhasanaditta",
       "description": "Profile README: animated SVG cards",
@@ -1706,7 +1734,7 @@
        "name": "Python",
        "color": "#3572A5"
       },
-      "pushedAt": "2026-12-15T23:06:26Z",
+      "pushedAt": "2026-12-16T14:23:23Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
@@ -1721,18 +1749,6 @@
       "pushedAt": "2026-12-13T16:25:13Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/knowledge-graph-builder"
-     },
-     {
-      "name": "EWUdiots",
-      "description": "EWUdiots: unofficial student hub for East West University — routine, CGPA, 3D campus map, live notices, faculty directory, study tools",
-      "stargazerCount": 0,
-      "primaryLanguage": {
-       "name": "JavaScript",
-       "color": "#f1e05a"
-      },
-      "pushedAt": "2026-12-07T22:04:05Z",
-      "homepageUrl": null,
-      "url": "https://github.com/yusufhasanaditta/EWUdiots"
      },
      {
       "name": "oncoagent-mvp",
