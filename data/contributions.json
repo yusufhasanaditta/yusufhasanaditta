@@ -4,9 +4,9 @@
    "login": "yusufhasanaditta",
    "createdAt": "2025-10-29T13:08:35Z",
    "contributionsCollection": {
-    "totalCommitContributions": 233,
+    "totalCommitContributions": 242,
     "contributionCalendar": {
-     "totalContributions": 249,
+     "totalContributions": 261,
      "weeks": [
       {
        "contributionDays": [
@@ -1696,7 +1696,11 @@
         },
         {
          "date": "2026-12-25",
-         "contributionCount": 1
+         "contributionCount": 6
+        },
+        {
+         "date": "2026-12-26",
+         "contributionCount": 7
         }
        ]
       }
@@ -1704,8 +1708,44 @@
     }
    },
    "repositories": {
-    "totalCount": 16,
+    "totalCount": 19,
     "nodes": [
+     {
+      "name": "bangla-speech-to-text",
+      "description": "Bangla speech to text and subtitles on an ordinary laptop. Offline, no GPU, no API key.",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "Python",
+       "color": "#3572A5"
+      },
+      "pushedAt": "2026-12-25T23:24:28Z",
+      "homepageUrl": "https://bangla-speech-to-text-yusuf.vercel.app",
+      "url": "https://github.com/yusufhasanaditta/bangla-speech-to-text"
+     },
+     {
+      "name": "bangla-faq-chatbot",
+      "description": "Offline FAQ chatbot that understands Bangla, Banglish and English. Pure Python, no API key.",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "Python",
+       "color": "#3572A5"
+      },
+      "pushedAt": "2026-12-25T23:16:37Z",
+      "homepageUrl": "https://bangla-faq-chatbot-yusuf.vercel.app",
+      "url": "https://github.com/yusufhasanaditta/bangla-faq-chatbot"
+     },
+     {
+      "name": "face-attendance",
+      "description": "Privacy-first face attendance: consent required, no photos stored, full erasure. Runs offline.",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "Python",
+       "color": "#3572A5"
+      },
+      "pushedAt": "2026-12-25T23:16:19Z",
+      "homepageUrl": "https://face-attendance-yusuf.vercel.app",
+      "url": "https://github.com/yusufhasanaditta/face-attendance"
+     },
      {
       "name": "DocConnect",
       "description": "DocConnect - Verified professional network for doctors and hospitals with connected patient care",
@@ -1714,9 +1754,21 @@
        "name": "TypeScript",
        "color": "#3178c6"
       },
-      "pushedAt": "2026-12-24T18:52:28Z",
+      "pushedAt": "2026-12-25T22:39:55Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/DocConnect"
+     },
+     {
+      "name": "yusufhasanaditta",
+      "description": "Profile README: animated SVG cards",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "Python",
+       "color": "#3572A5"
+      },
+      "pushedAt": "2026-12-25T10:33:13Z",
+      "homepageUrl": null,
+      "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
      {
       "name": "efootball-analyze",
@@ -1729,18 +1781,6 @@
       "pushedAt": "2026-12-24T18:38:04Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/efootball-analyze"
-     },
-     {
-      "name": "yusufhasanaditta",
-      "description": "Profile README: animated SVG cards",
-      "stargazerCount": 0,
-      "primaryLanguage": {
-       "name": "Python",
-       "color": "#3572A5"
-      },
-      "pushedAt": "2026-12-24T18:37:04Z",
-      "homepageUrl": null,
-      "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
      {
       "name": "porichoy",
