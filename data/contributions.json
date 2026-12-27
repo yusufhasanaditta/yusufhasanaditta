@@ -11,38 +11,6 @@
       {
        "contributionDays": [
         {
-         "date": "2025-12-21",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-22",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-23",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-24",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-25",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-26",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-27",
-         "contributionCount": 0
-        }
-       ]
-      },
-      {
-       "contributionDays": [
-        {
          "date": "2025-12-28",
          "contributionCount": 0
         },
@@ -1703,6 +1671,14 @@
          "contributionCount": 7
         }
        ]
+      },
+      {
+       "contributionDays": [
+        {
+         "date": "2026-12-27",
+         "contributionCount": 0
+        }
+       ]
       }
      ]
     }
@@ -1710,6 +1686,18 @@
    "repositories": {
     "totalCount": 19,
     "nodes": [
+     {
+      "name": "yusufhasanaditta",
+      "description": "Profile README: animated SVG cards",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "Python",
+       "color": "#3572A5"
+      },
+      "pushedAt": "2026-12-26T09:58:52Z",
+      "homepageUrl": null,
+      "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
+     },
      {
       "name": "bangla-speech-to-text",
       "description": "Bangla speech to text and subtitles on an ordinary laptop. Offline, no GPU, no API key.",
@@ -1757,18 +1745,6 @@
       "pushedAt": "2026-12-25T22:39:55Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/DocConnect"
-     },
-     {
-      "name": "yusufhasanaditta",
-      "description": "Profile README: animated SVG cards",
-      "stargazerCount": 0,
-      "primaryLanguage": {
-       "name": "Python",
-       "color": "#3572A5"
-      },
-      "pushedAt": "2026-12-25T10:33:13Z",
-      "homepageUrl": null,
-      "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
      {
       "name": "efootball-analyze",
