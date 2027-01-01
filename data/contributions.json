@@ -4,9 +4,9 @@
    "login": "yusufhasanaditta",
    "createdAt": "2025-10-29T13:08:35Z",
    "contributionsCollection": {
-    "totalCommitContributions": 242,
+    "totalCommitContributions": 243,
     "contributionCalendar": {
-     "totalContributions": 261,
+     "totalContributions": 263,
      "weeks": [
       {
        "contributionDays": [
@@ -1693,6 +1693,10 @@
         {
          "date": "2026-12-31",
          "contributionCount": 0
+        },
+        {
+         "date": "2027-01-01",
+         "contributionCount": 2
         }
        ]
       }
@@ -1703,6 +1707,18 @@
     "totalCount": 19,
     "nodes": [
      {
+      "name": "matibondhu",
+      "description": "MatiBondhu - voice-first AI companion for Bangladeshi farmers",
+      "stargazerCount": 0,
+      "primaryLanguage": {
+       "name": "JavaScript",
+       "color": "#f1e05a"
+      },
+      "pushedAt": "2026-12-31T20:35:08Z",
+      "homepageUrl": "https://matibondhu.vercel.app",
+      "url": "https://github.com/yusufhasanaditta/matibondhu"
+     },
+     {
       "name": "EWUdiots",
       "description": "EWUdiots: unofficial student hub for East West University — routine, CGPA, 3D campus map, live notices, faculty directory, study tools",
       "stargazerCount": 0,
@@ -1710,7 +1726,7 @@
        "name": "JavaScript",
        "color": "#f1e05a"
       },
-      "pushedAt": "2026-12-30T14:57:55Z",
+      "pushedAt": "2026-12-31T17:26:49Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/EWUdiots"
      },
@@ -1722,7 +1738,7 @@
        "name": "Python",
        "color": "#3572A5"
       },
-      "pushedAt": "2026-12-30T10:45:14Z",
+      "pushedAt": "2026-12-31T10:55:51Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/yusufhasanaditta"
      },
@@ -1905,18 +1921,6 @@
       "pushedAt": "2026-12-17T17:16:43Z",
       "homepageUrl": null,
       "url": "https://github.com/yusufhasanaditta/oncoagent-sms"
-     },
-     {
-      "name": "matibondhu",
-      "description": "MatiBondhu - voice-first AI companion for Bangladeshi farmers",
-      "stargazerCount": 0,
-      "primaryLanguage": {
-       "name": "JavaScript",
-       "color": "#f1e05a"
-      },
-      "pushedAt": "2026-12-17T16:34:47Z",
-      "homepageUrl": null,
-      "url": "https://github.com/yusufhasanaditta/matibondhu"
      },
      {
       "name": "Portfolio",
