@@ -13,5 +13,5 @@
 .c{animation:blink 1s steps(1) infinite}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;clip-path:none!important}}
 </style><g class="a" style="animation-delay:2.40s"><rect x="1" y="1" width="408" height="158" rx="18" fill="#F4F1EA" stroke="#DED8CC" stroke-width="1.5"/>
-<text x="24" y="48" font-family="Instrument Serif" font-size="30" fill="#141414">EWUdiots</text><text x="24" y="84" font-family="Geist" font-size="14" fill="#6B6760">EWUdiots: unofficial student hub for East West</text><text x="24" y="105" font-family="Geist" font-size="14" fill="#6B6760">University — routine, CGPA, 3D campus map, live…</text>
-<circle cx="30" cy="131" r="5" fill="#f1e05a"/><text x="42" y="136" font-family="Geist" font-size="13" fill="#141414">JavaScript</text></g></svg>
+<text x="24" y="48" font-family="Instrument Serif" font-size="30" fill="#141414">EWUdiots</text><text x="24" y="84" font-family="Geist" font-size="14" fill="#6B6760">EWUdiots downloads: unofficial student app for EWU</text>
+<circle cx="30" cy="131" r="5" fill="#6B6760"/><text x="42" y="136" font-family="Geist" font-size="13" fill="#141414"></text><text x="386" y="136" text-anchor="end" font-family="Geist SemiBold" font-size="13" fill="#2B59FF">live ↗</text></g></svg>
